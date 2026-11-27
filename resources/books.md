@@ -27,6 +27,8 @@
 
 **Reading List**
 
+- _Beyond Vibe Coding: From Coder to Ai-Era Developer_ by Addy Osmani
+
 - _A Philosophy of Software Design_ by John Ousterhout
 
 - _Software Architecture: The Hard Parts_ by Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani
@@ -57,8 +59,6 @@
 - _De wetenschap van succes_ by Jeroen De Flander
 
 - _Crucial Conversations_ by Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
-
-- _Learning to Flourish in the Age of AI_ by Stephen M. Kosslyn
 
 - _Modern Software Engineering_ by David Farley
 
